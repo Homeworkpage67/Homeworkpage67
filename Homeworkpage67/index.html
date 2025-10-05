@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cookie Clicker Clone v3.3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 id="bakery-name">My Bakery</h1>
+  <div id="top-stats">
+    <div id="cookies">0 cookies</div>
+    <div id="cps">0 cps</div>
+    <div id="lumps">Sugar Lumps: 0</div>
+  </div>
+</header>
+<main>
+  <section id="play-area">
+    <div id="cookie-wrap"><button id="big-cookie"></button></div>
+    <div id="controls">
+      <button id="export">Export Save</button>
+      <button id="import">Import Save</button>
+      <button id="download-save">Download Save</button>
+      <button id="reset">Reset</button>
+      <button id="open-changelog">Changelog</button>
+    </div>
+  </section>
+  <section id="shop"><h2>Buildings</h2><div id="buildings"></div>
+    <h2>Upgrades</h2><div id="upgrades"></div>
+  </section>
+  <aside id="log"><h3>Achievements</h3><div id="achievements"></div></aside>
+</main>
+<div id="changelog-modal" class="modal hidden">
+  <div class="modal-content">
+    <h3>Changelog</h3>
+    <div id="changelogContent"></div>
+    <button id="changelog-close">Close</button>
+  </div>
+</div>
+<footer id="versionFooter">Loading version...</footer>
+<script src="game.js"></script>
+</body>
+</html>

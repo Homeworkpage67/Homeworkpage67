@@ -1,0 +1,33 @@
+{
+  "v3.3": {
+    "title": "Sleek Graphics + Humor Pass",
+    "changes": [
+      "Added high-res 256x256 sleek PNG graphics",
+      "Funny names and descriptions for upgrades & achievements",
+      "In-game changelog updated",
+      "Repo structure GitHub-ready with LICENSE and README"
+    ]
+  },
+  "v3.2": {
+    "title": "Polished PNGs, 67 Arises, Mastery",
+    "changes": [
+      "Achievements expanded",
+      "Changelog modal"
+    ]
+  },
+  "v3.1": {
+    "title": "SVG Scaffolded Build",
+    "changes": [
+      "SVG placeholders",
+      "Ascension trees",
+      "Funny upgrades"
+    ]
+  },
+  "v3.0": {
+    "title": "Playable Core",
+    "changes": [
+      "Core gameplay loop",
+      "Minigame prototypes"
+    ]
+  }
+}

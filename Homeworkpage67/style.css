@@ -1,0 +1,5 @@
+body{font-family:sans-serif;background:#fafafa;}
+#big-cookie{width:200px;height:200px;background:url('graphics/cookie.png') no-repeat center/contain;border:none;cursor:pointer}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center}
+.modal.hidden{display:none}
+.modal-content{background:#fff;padding:20px;border-radius:10px;max-width:600px}
